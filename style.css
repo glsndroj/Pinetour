@@ -1,0 +1,504 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.HeroImage {
+  background-image: url("./images/heroimage.png");
+  background-size: cover;
+  padding-top: 30px;
+  height: 920px;
+}
+.header {
+  display: flex;
+  justify-content: space-around;
+  color: white;
+}
+.logo {
+  width: 101px;
+  height: 35px;
+}
+.menu {
+  display: flex;
+  gap: 24px;
+  color: #ffffff;
+  text-align: center;
+  font-size: 18px;
+  font-style: normal;
+  font-family: inter;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: capitalize;
+}
+.user {
+  width: 20px;
+  height: 20px;
+}
+.action {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 50%;
+  border-style: none;
+  padding: 13px;
+  font-style: normal;
+  font-size: 14px;
+}
+
+.menu p {
+  width: 100px;
+}
+
+.t1 {
+  align-self: stretch;
+  text-align: center;
+  color: #e8edf2b8;
+  font-size: 80px;
+  font-style: normal;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  line-height: 100%;
+  padding-top: 169px;
+  text-transform: uppercase;
+}
+
+.t2 {
+  color: #fdfdfefa;
+  font-size: 250px;
+  font-style: normal;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  line-height: 100%;
+  text-align: center;
+}
+.t3 {
+  text-align: center;
+  color: #ffffffcc;
+  font-size: 64px;
+  font-style: normal;
+  font-family: "Hanuman", serif;
+  font-weight: 900;
+  line-height: 100%;
+  padding-bottom: 210px;
+}
+
+.container {
+  background-image: url("./images/location.png");
+  background-size: cover;
+  display: flex;
+  padding: 65px 119px;
+  justify-content: center;
+  align-items: center;
+  align-items: stretch;
+  gap: 40px;
+}
+
+.main {
+  position: relative;
+}
+.main:hover {
+  transition: 0.5s;
+}
+.hover-black {
+  background-color: black;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  border-radius: 40px;
+  transition: 0.4s;
+}
+
+.hover-black:hover {
+  opacity: 0.6;
+  transition: 0.4s;
+}
+
+.main img {
+  box-shadow: -8px -8px rgba(31, 114, 170, 0.46),
+    8px 8px rgba(41, 114, 139, 0.25);
+  border-radius: 40px;
+}
+.t_text {
+  color: #fdfdfecc;
+  position: absolute;
+  top: 45%;
+  width: 100%;
+  text-align: center;
+  font-family: bebas neue;
+  font-size: 37px;
+  font-style: normal;
+  font-weight: 400;
+  z-index: 1;
+}
+
+.map {
+  background-image: url(./images/map.png);
+  background-size: cover;
+  height: 1400px;
+}
+
+.headtext {
+  align-self: stretch;
+  padding-top: 180px;
+  text-align: center;
+  color: black;
+  font-size: 62px;
+  font-family: inter;
+  font-style: normal;
+  font-weight: 600;
+}
+.text1 {
+  color: rgba(24, 24, 27, 0.7);
+  text-align: center;
+  align-self: stretch;
+  font-size: 30px;
+  font-family: inter;
+  font-style: normal;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.leftcontainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 80px;
+  width: 1280px;
+  height: 640px;
+  margin-left: 120px;
+  margin-top: 100px;
+  position: relative;
+}
+.day {
+  background-color: #eee9d9;
+  width: 513px;
+  height: 150px;
+  border-radius: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  opacity: 0.8;
+}
+.day:hover {
+  border: solid 2px white;
+}
+
+.day2 {
+  background: rgba(139, 184, 193, 0.8);
+  opacity: 0.8;
+}
+
+.day3 {
+  background: rgba(170, 216, 215, 0.8);
+  opacity: 0.8;
+}
+.day4 {
+  background-color: rgba(139, 192, 189, 0.8);
+  opacity: 0.8;
+}
+
+.day5 {
+  background-color: rgba(151, 204, 224, 0.8);
+  opacity: 0.8;
+}
+
+.daybutton {
+  border-radius: 40px;
+  border-style: none;
+  width: 52px;
+  height: 52px;
+}
+.day h3 {
+  font-size: 24px;
+  font-family: inter;
+  color: #09090b;
+  font-style: normal;
+  font-weight: 500;
+}
+.day p {
+  font-size: 12px;
+  font-family: montserrat;
+}
+
+.pintext {
+  display: flex;
+  width: 200px;
+}
+.rightside {
+  position: absolute;
+}
+.squarepin {
+  position: absolute;
+  left: 1650px;
+  top: 380px;
+}
+.square1 {
+  position: absolute;
+  left: 1527px;
+  top: 272px;
+}
+.monasterypin {
+  position: absolute;
+  left: 1350px;
+  top: 140px;
+}
+.monastery1 {
+  position: absolute;
+
+  left: 1242px;
+  top: 58px;
+}
+.khorgopin {
+  position: absolute;
+  left: 1100px;
+  top: 330px;
+}
+.khorgo1 {
+  position: absolute;
+  left: 1029px;
+  top: 253px;
+}
+.terkhpin {
+  position: absolute;
+  left: 1010px;
+  top: 330px;
+}
+.terkh1 {
+  position: absolute;
+
+  left: 932px;
+  top: 273px;
+}
+.khuvsgul1 {
+  position: absolute;
+  left: 902px;
+  top: -130px;
+}
+.square1,
+.monastery1,
+.khorgo1,
+.terkh1,
+.khuvsgul1 {
+  opacity: 0;
+}
+.day1:hover ~ .square1 {
+  opacity: 1;
+}
+.day2:hover ~ .monastery1 {
+  opacity: 1;
+}
+.day3:hover ~ .khorgo1 {
+  opacity: 1;
+}
+.day4:hover ~ .terkh1 {
+  opacity: 1;
+}
+.day5:hover ~ .khuvsgul1 {
+  opacity: 1;
+}
+
+.footer {
+  background-image: url(./images/footer.png);
+  background-size: cover;
+  height: 1120px;
+}
+
+.footerhead {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footerhd {
+  color: black;
+  font-family: inter;
+  font-size: 62px;
+  font-weight: 600;
+  padding-top: 60px;
+}
+
+.footerhdp {
+  color: rgba(24, 24, 27, 0.7);
+  font-family: inter;
+  font-size: 30px;
+  font-size: normal;
+  font-weight: 500;
+}
+
+.footercard {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding-top: 100px;
+}
+
+.card1,
+.card2,
+.card3 {
+  display: flex;
+  flex-direction: column;
+  background-color: #fafbfc;
+  width: 384px;
+  height: 527px;
+  border-radius: 40px;
+  padding: 30px 30px 30px 30px;
+  gap: 16px;
+  transition: 0.5s;
+}
+
+.cardhead {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.budgettext {
+  color: #121316;
+  font-family: inter;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.price {
+  color: #303030;
+  font-family: Montserrat;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 600;
+  padding-top: 30px;
+}
+.pricetext {
+  color: #919191;
+  font-size: 16px;
+  font-family: inter;
+  font-style: normal;
+  font-weight: 400;
+  padding-top: 20px;
+}
+.card2_popular {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+.popular {
+  background-color: #6972b5;
+  color: white;
+  display: flex;
+  border-radius: 40px;
+  padding: 4px 16px 4px 23px;
+  font-family: inter;
+  font-size: 16px;
+  font-weight: 500;
+  width: 100px;
+  align-items: center;
+}
+
+.midtext {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.includes {
+  font-family: inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  padding-left: 50px;
+}
+.checktext {
+  display: flex;
+  flex-direction: column;
+  color: #3f4145;
+  font-family: inter;
+  font-size: 14px;
+  gap: 16px;
+}
+.checktext div {
+  display: flex;
+}
+.checktext p {
+  padding-left: 29px;
+}
+
+.packagebutton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #a4d1e2;
+  color: black;
+  width: 336px;
+  height: 48px;
+  border-radius: 40px;
+  font-family: inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  transition: 0.5s;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover {
+  box-shadow: -8px -8px #7b7a7a83, 8px 8px rgba(41, 114, 139, 0.25);
+  border-radius: 40px;
+}
+.card1:hover .packagebutton {
+  background-color: black;
+  color: white;
+}
+.card2:hover .packagebutton {
+  background-color: black;
+  color: white;
+}
+.card3:hover .packagebutton {
+  background-color: black;
+  color: white;
+}
+
+.footerend {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 300px;
+}
+
+.insidefooter {
+  display: flex;
+  align-items: center;
+  align-items: end;
+
+  width: 80%;
+  height: 171px;
+}
+.leftside {
+  display: flex;
+  padding-left: 200px;
+  color: #6972b5;
+  font-size: 18px;
+  font-family: montserrat;
+  font-weight: 700;
+  text-align: center;
+  gap: 20px;
+}
+.fb,
+.ig {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  background-color: white;
+  width: 167px;
+  height: 44px;
+}
+.footerlogo {
+  display: flex;
+  margin-left: 900px;
+}
